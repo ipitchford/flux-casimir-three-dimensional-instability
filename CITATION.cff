@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the accompanying manuscript."
+type: article
+title: "Instability of three-dimensional de Sitter candidates supported by flux and Casimir energy"
+authors:
+  - family-names: Anonymous
+version: 0.1.0-candidate
+doi: 10.5281/zenodo.24763969
+repository-code: "https://github.com/ipitchford/flux-casimir-three-dimensional-instability"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24763969
+    description: "This version"
+  - type: doi
+    value: 10.5281/zenodo.24763968
+    description: "All versions (concept DOI)"
+date-released: 2026-12-03
+license: CC0-1.0
+abstract: >-
+  Mixed scalar and shape variations exclude de Sitter minima in three specified
+  leading-order flux and Casimir compactification sectors in three external
+  dimensions: ungauged half-maximal parents in dimensions 7-10, type II direct
+  products on flat seven-manifolds with harmonic flux, and flat eight-tori in
+  eleven-dimensional supergravity. The statements concern the displayed leading
+  potentials; they do not bound omitted corrections or establish effective-theory
+  control. This is an unrefereed candidate.

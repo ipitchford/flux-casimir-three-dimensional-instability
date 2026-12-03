@@ -1,0 +1,2 @@
+Exterior-cube Hessian trace 216/7 verified on all 630 basis/polarisation tests.
+Winding transverse trace verified at four rational directions, including t=0 and 1.

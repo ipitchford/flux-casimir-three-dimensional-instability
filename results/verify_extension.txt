@@ -1,0 +1,7 @@
+Mixed winding second derivative: 1600 - 902*t + 143*t^2
+Mixed kinetic norm: 92; variance contribution: -143*C*Var(t)
+Monotonicity and crossing polynomial 90692*r^2+4745*r-50077: PASS
+0.71737880 < r_star < 0.71737882
+6.16476254 < kappa < 6.16476255
+Uniform torus mass bound: m_min^2/H^2 <= -kappa < -6
+Zero-electric branch: radial m_min^2/H^2 <= -9 < -kappa

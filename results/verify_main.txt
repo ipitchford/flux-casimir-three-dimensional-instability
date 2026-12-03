@@ -1,0 +1,5 @@
+Half-maximal mixed Hessian, determinant, correction identity: PASS
+Lorentzian exterior/Hodge tests on 175 nonzero flux pairs: PASS
+Half-maximal bounds for D=7,8,9,10: -120/13, -60/7, -8, -15/2
+T8 at r=4/5: radial ratio=0; full shape trace/A=8/3; transverse trace/A <= -50714/5775
+Transverse exterior-power trace on all 35 coordinate 3-forms: PASS

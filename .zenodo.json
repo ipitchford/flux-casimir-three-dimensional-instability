@@ -1,0 +1,84 @@
+{
+ "title": "Instability of three-dimensional de Sitter candidates supported by flux and Casimir energy",
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "description": "<p><strong>Unrefereed research candidate.</strong> Mixed scalar and shape variations exclude minima in three specified leading-order compactification sectors.</p><p><strong>Context.</strong> A compactification turns some spatial dimensions into a small internal geometry. Flux through that geometry stores positive energy; the vacuum energy of massless fields can add a negative Casimir term, and the two can balance at a stationary volume. A stable vacuum also needs every other physical scalar direction, including changes of shape and coupling, to resist perturbations. Valeixo Bento and Montero (2026) ruled out many source-free flux&ndash;Casimir de Sitter minima but left several three-dimensional sectors open.</p><p><strong>Results.</strong> For specified ungauged half-maximal parent theories in dimensions 7&ndash;10, a mixed radius&ndash;dilaton variation gives m<sub>min</sub><sup>2</sup>/H<sup>2</sup> &le; &minus;120/(D+6). For type IIA or IIB direct products on a flat seven-dimensional internal space with harmonic flux, a nonzero external Neveu&ndash;Schwarz three-form forces zero external curvature; the zero-electric branch has the known dilaton instability; a sufficient spectral-gap condition extends the electric-branch argument to spatially varying fluxes on unwarped flat products with constant dilaton. For a flat eight-torus in eleven-dimensional supergravity, the electric flux selects a seven-plane of metric variations; its shape trace and a mixed size&ndash;shape variation give m<sub>min</sub><sup>2</sup>/H<sup>2</sup> &le; &minus;&kappa; with 6.16476254 &lt; &kappa; &lt; 6.16476255.</p><p><strong>Limits.</strong> These are finite-modulus statements about the displayed two-derivative potentials plus the free massless Casimir term. They neither construct a controlled vacuum nor bound omitted corrections. A conditional cubic-torus radius balance with unit magnetic flux and antiperiodic fermions on all eight cycles places the cycle lengths at about 4.3&ndash;5.7 reduced eleven-dimensional Planck lengths: only a few Planck lengths per cycle, and increasing flux makes them smaller. No effective-theory control, weak string coupling or full critical point is established. General flat quotients, warping and localised sources need other arguments, and the four-dimensional de Sitter question is not decided.</p><p><strong>Assurance.</strong> Written proofs; three exact SymPy checkers replayed under python -O with negative controls; internal AI-assisted review (Codex gpt-6-astra lead, five-role review and follow-up) and a Claude cross-model audit recorded as AI-assisted adversarial review. Not peer reviewed; no independent external verification is claimed.</p><p>Author: Anonymous. Text CC0-1.0; code MIT.</p>",
+ "creators": [
+  {
+   "name": "Anonymous"
+  }
+ ],
+ "access_right": "open",
+ "license": "cc-zero",
+ "version": "0.1.0-candidate",
+ "publication_date": "2026-12-03",
+ "doi": "10.5281/zenodo.24763969",
+ "keywords": [
+  "de Sitter",
+  "flux compactification",
+  "Casimir energy",
+  "no-go theorem",
+  "moduli stability",
+  "eleven-dimensional supergravity",
+  "type II supergravity",
+  "torus compactification"
+ ],
+ "notes": "Code (*.py and the CI workflow) is MIT; prose, manuscript, bibliography, figure, results and records are CC0-1.0.",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/ipitchford/flux-casimir-three-dimensional-instability/tree/v0.1.0-candidate",
+   "relation": "isSupplementTo",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://evidencepress.org/releases/flux-casimir-three-dimensional-instability/",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.1007/JHEP04(2026)097",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/JHEP01(2026)099",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/JHEP07(2026)191",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/JHEP04(2026)018",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/JHEP02(2015)079",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/JHEP10(2024)039",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1088/0264-9381/30/4/045008",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "arXiv:2610.27058",
+   "relation": "references",
+   "scheme": "arxiv"
+  },
+  {
+   "identifier": "arXiv:2611.10116",
+   "relation": "references",
+   "scheme": "arxiv"
+  }
+ ]
+}

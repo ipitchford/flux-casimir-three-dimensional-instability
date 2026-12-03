@@ -1,0 +1,257 @@
+{
+ "schemaVersion": "1.0",
+ "provenance": "Compiled for 0.1.0-candidate from the dated source reading, later-work searches and corpus comparison of the internal AI-assisted preparation (Codex gpt-6-astra lead), the claim-to-evidence binding, the Claude cross-model audit and the paper (Sections 1-5). It records scrutiny performed, not historical priority.",
+ "contributionMap": [
+  {
+   "claim": "Ungauged half-maximal parents in D=7-10 with surviving radius and dilaton: a mixed radius-dilaton variation gives m_min^2/H^2 <= -120/(D+6) at every positive critical point of the four-term potential; approached as A/B tends to infinity, attained at finite coefficients for D=9 only",
+   "unit": "statement",
+   "paperLocation": "abstract; Theorem 1; Section 2",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "web search (arXiv primary records, publisher and indexing sites); exact-title and identifier searches for later work",
+     "query": "\"de Sitter\" \"Casimir\" \"three-dimensional\" instability 2026; \"Casimir\" \"harmonic\" \"flux\" \"de Sitter\" torus 2026; \"2510.18945\" \"2610.27058\"; \"Casimir\" \"120\" \"D+6\" de Sitter; Casimir de Sitter torus instability 2026 (arXiv); \"2611.10116\"; \"Casimir\" \"de Sitter\" \"2026\" \"Bento\"; Casimir de Sitter T8 eight torus electric flux three-dimensional instability"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read in primary text: BM arXiv:2510.18945v1; BM arXiv:2507.02037v3 and erratum JHEP07(2026)191; ABR arXiv:2507.17802v2; ABBM arXiv:2610.27058v1; ABCV arXiv:2611.10116v1; PS arXiv:2407.16781v1; HSZ arXiv:1411.5696v2; FH arXiv:1209.4884v1",
+     "query": "BM Sects. 2-3, Table 2, Fig. 2; BMearly Sect. 4.3 Eq. 4.23, App. A Eqs. A.4, A.6, Eq. 4.53; ABR Sect. 6.1; ABBM Sects. 2-4, Eqs. 3.9, 3.15, exceptional d=3 n=8 paragraph; ABCV Sects. 6.2, 7.2, D.3; PS Sects. 2.3, 3.1, 3.3, App. B; HSZ Eq. 4.1; FH Sect. 5.4 Eqs. 5.9-5.11"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the Evidence Press corpus (published release pages and metadata, read-only) and the batch index",
+     "query": "Casimir; Riemann-flat; Scherk; Valeixo; Montero; de Sitter"
+    }
+   ],
+   "closestPriorWork": "Valeixo Bento and Montero 2026 (BM, Table 2: the residual half-maximal three-dimensional cases); Hohm, Sen and Zwiebach 2015 (the ungauged action)",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "the residual question is BM's; the mixed-direction bound was not found in the searches"
+  },
+  {
+   "claim": "Type IIA/IIB direct products on a flat internal seven-manifold with harmonic flux and constant dilaton: a nonzero electric NS three-form forces zero external curvature; a sufficient flux-to-spectral-gap condition extends this to spatially varying fluxes on unwarped flat products with constant dilaton",
+   "unit": "statement",
+   "paperLocation": "abstract; Theorem 2; Section 3 and 3.1",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "web search (arXiv primary records, publisher and indexing sites); exact-title and identifier searches for later work",
+     "query": "\"de Sitter\" \"Casimir\" \"three-dimensional\" instability 2026; \"Casimir\" \"harmonic\" \"flux\" \"de Sitter\" torus 2026; \"2510.18945\" \"2610.27058\"; \"Casimir\" \"120\" \"D+6\" de Sitter; Casimir de Sitter torus instability 2026 (arXiv); \"2611.10116\"; \"Casimir\" \"de Sitter\" \"2026\" \"Bento\"; Casimir de Sitter T8 eight torus electric flux three-dimensional instability"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read in primary text: BM arXiv:2510.18945v1; BM arXiv:2507.02037v3 and erratum JHEP07(2026)191; ABR arXiv:2507.17802v2; ABBM arXiv:2610.27058v1; ABCV arXiv:2611.10116v1; PS arXiv:2407.16781v1; HSZ arXiv:1411.5696v2; FH arXiv:1209.4884v1",
+     "query": "BM Sects. 2-3, Table 2, Fig. 2; BMearly Sect. 4.3 Eq. 4.23, App. A Eqs. A.4, A.6, Eq. 4.53; ABR Sect. 6.1; ABBM Sects. 2-4, Eqs. 3.9, 3.15, exceptional d=3 n=8 paragraph; ABCV Sects. 6.2, 7.2, D.3; PS Sects. 2.3, 3.1, 3.3, App. B; HSZ Eq. 4.1; FH Sect. 5.4 Eqs. 5.9-5.11"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the Evidence Press corpus (published release pages and metadata, read-only) and the batch index",
+     "query": "Casimir; Riemann-flat; Scherk; Valeixo; Montero; de Sitter"
+    }
+   ],
+   "closestPriorWork": "Parameswaran and Serra 2024 (field equations, trace identity, the known zero-electric dilaton instability, and the electric branch left undecided by the universal dilaton test)",
+   "verdict": "partially-known-cited",
+   "verdictNote": "the zero-electric instability and trace identities are PS's and credited; the electric-branch closure via both RR wedge constraints is the contribution"
+  },
+  {
+   "claim": "Flat eight-torus in eleven-dimensional supergravity with an ordinary spin structure: m_min^2/H^2 <= -kappa, kappa = 5098/385 - 6 sqrt(24950409)/4235, 6.16476254 < kappa < 6.16476255, at every positive critical point obeying the four-form equation",
+   "unit": "statement",
+   "paperLocation": "abstract; Theorem 3; Section 4",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "web search (arXiv primary records, publisher and indexing sites); exact-title and identifier searches for later work",
+     "query": "\"de Sitter\" \"Casimir\" \"three-dimensional\" instability 2026; \"Casimir\" \"harmonic\" \"flux\" \"de Sitter\" torus 2026; \"2510.18945\" \"2610.27058\"; \"Casimir\" \"120\" \"D+6\" de Sitter; Casimir de Sitter torus instability 2026 (arXiv); \"2611.10116\"; \"Casimir\" \"de Sitter\" \"2026\" \"Bento\"; Casimir de Sitter T8 eight torus electric flux three-dimensional instability"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read in primary text: BM arXiv:2510.18945v1; BM arXiv:2507.02037v3 and erratum JHEP07(2026)191; ABR arXiv:2507.17802v2; ABBM arXiv:2610.27058v1; ABCV arXiv:2611.10116v1; PS arXiv:2407.16781v1; HSZ arXiv:1411.5696v2; FH arXiv:1209.4884v1",
+     "query": "BM Sects. 2-3, Table 2, Fig. 2; BMearly Sect. 4.3 Eq. 4.23, App. A Eqs. A.4, A.6, Eq. 4.53; ABR Sect. 6.1; ABBM Sects. 2-4, Eqs. 3.9, 3.15, exceptional d=3 n=8 paragraph; ABCV Sects. 6.2, 7.2, D.3; PS Sects. 2.3, 3.1, 3.3, App. B; HSZ Eq. 4.1; FH Sect. 5.4 Eqs. 5.9-5.11"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the Evidence Press corpus (published release pages and metadata, read-only) and the batch index",
+     "query": "Casimir; Riemann-flat; Scherk; Valeixo; Montero; de Sitter"
+    }
+   ],
+   "closestPriorWork": "BM 2026 (two-modulus feasibility region, Fig. 2); Aparici-Basile-Valeixo Bento-Montero 2026 (full-shape Laplacian method for AdS stability; exceptional d=3, n=8 case by a scale-control argument); Alvarez-Garcia-Basile-Chen-Vafa 2026 (parametric control including shape limits)",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "the finite-modulus de Sitter bound was not found; the broad idea of Casimir shape instability is credited and not claimed as new"
+  },
+  {
+   "claim": "Method: Rayleigh bounds from (i) the shape trace restricted to the seven-plane transverse to the electric flux and (ii) a mixed size-shape variation, both controlled by positive Casimir winding weights and the moment inequality E[t^2] >= mu^2 instead of evaluating the lattice sum; the constant follows where the two analytic bounds cross",
+   "unit": "method",
+   "paperLocation": "Section 4 (Eqs. 13-16)",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read in primary text: BM arXiv:2510.18945v1; BM arXiv:2507.02037v3 and erratum JHEP07(2026)191; ABR arXiv:2507.17802v2; ABBM arXiv:2610.27058v1; ABCV arXiv:2611.10116v1; PS arXiv:2407.16781v1; HSZ arXiv:1411.5696v2; FH arXiv:1209.4884v1",
+     "query": "BM Sects. 2-3, Table 2, Fig. 2; BMearly Sect. 4.3 Eq. 4.23, App. A Eqs. A.4, A.6, Eq. 4.53; ABR Sect. 6.1; ABBM Sects. 2-4, Eqs. 3.9, 3.15, exceptional d=3 n=8 paragraph; ABCV Sects. 6.2, 7.2, D.3; PS Sects. 2.3, 3.1, 3.3, App. B; HSZ Eq. 4.1; FH Sect. 5.4 Eqs. 5.9-5.11"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "web search (arXiv primary records, publisher and indexing sites); exact-title and identifier searches for later work",
+     "query": "\"de Sitter\" \"Casimir\" \"three-dimensional\" instability 2026; \"Casimir\" \"harmonic\" \"flux\" \"de Sitter\" torus 2026; \"2510.18945\" \"2610.27058\"; \"Casimir\" \"120\" \"D+6\" de Sitter; Casimir de Sitter torus instability 2026 (arXiv); \"2611.10116\"; \"Casimir\" \"de Sitter\" \"2026\" \"Bento\"; Casimir de Sitter T8 eight torus electric flux three-dimensional instability"
+    }
+   ],
+   "closestPriorWork": "ABBM 2026 Eqs. 3.9, 3.15 (full-torus shape eigenvalues and the trace over all shapes); ABR 2026 (numerical AdS shape instabilities)",
+   "verdict": "partially-known-cited",
+   "verdictNote": "trace and Rayleigh tests over torus shapes are credited to ABBM; the electric-adapted restriction, the mixed direction and the moment-inequality crossing are the contribution"
+  }
+ ],
+ "sourcesReadInFull": [
+  {
+   "citation": "Valeixo Bento, B. and Montero, M., JHEP 2026(4) 97",
+   "usedFor": "the residual three-dimensional cases and the T8 feasibility region",
+   "readWhat": "arXiv:2510.18945v1 in full: all sections, appendices, footnotes and bibliography; Sects. 2-3, Table 2, Fig. 2",
+   "evidenceLocator": "https://doi.org/10.1007/JHEP04(2026)097",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Valeixo Bento, B. and Montero, M., JHEP 2026(1) 99, with erratum JHEP 2026(7) 191",
+   "usedFor": "the Riemann-flat Casimir formalism and the Section 4.1 scale conventions",
+   "readWhat": "arXiv:2507.02037v3 in full (corrected version) and the complete erratum; Eq. 4.53, Sect. 4.3 Eq. 4.23, App. A Eqs. A.4, A.6",
+   "evidenceLocator": "https://doi.org/10.1007/JHEP01(2026)099",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Aparici, M., Basile, I. and Risso, N., JHEP 2026(4) 18",
+   "usedFor": "earlier numerical shape instabilities in scale-separated AdS Casimir vacua",
+   "readWhat": "arXiv:2507.17802v2 in full; Sect. 6.1",
+   "evidenceLocator": "https://doi.org/10.1007/JHEP04(2026)018",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Aparici, M., Basile, I., Valeixo Bento, B. and Montero, M., arXiv:2610.27058v1 (2026)",
+   "usedFor": "full torus shape-Laplacian method and shape eigenvalues used in the comparison at r=4/5",
+   "readWhat": "arXiv:2610.27058v1 in full: Sects. 1-6, Apps. A-C; Eqs. 3.9, 3.15, Sect. 4",
+   "evidenceLocator": "https://arxiv.org/abs/2610.27058v1",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Alvarez-Garcia, R., Basile, I., Chen, S. and Vafa, C., arXiv:2611.10116v1 (2026)",
+   "usedFor": "parametric-control results including shape limits, distinguished from the finite-modulus test",
+   "readWhat": "arXiv:2611.10116v1 in full; Sects. 6.2, 7.2, App. D.3",
+   "evidenceLocator": "https://arxiv.org/abs/2611.10116v1",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Parameswaran, S. and Serra, M., JHEP 2024(10) 39",
+   "usedFor": "type II field equations, trace identity and the known zero-electric instability",
+   "readWhat": "arXiv:2407.16781v1 in full including Apps. A-C; Sect. 2.3 Eqs. 17, 20, 24, 28, 30; Sect. 3.1 Eqs. 49-60; Sect. 3.3 Eqs. 68-71; App. B Eqs. 159-161",
+   "evidenceLocator": "https://doi.org/10.1007/JHEP10(2024)039",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Hohm, O., Sen, A. and Zwiebach, B., JHEP 2015(2) 79",
+   "usedFor": "the ungauged half-maximal action and its string-frame prefactor",
+   "readWhat": "arXiv:1411.5696v2 in full; Eq. 4.1",
+   "evidenceLocator": "https://doi.org/10.1007/JHEP02(2015)079",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Figueroa-O'Farrill, J. and Hustler, N., Class. Quantum Grav. 30 (2013) 045008",
+   "usedFor": "a mixed-flux curved illustration of a nonzero null Lorentzian flux",
+   "readWhat": "arXiv:1209.4884v1 in full; Sect. 5.4 Eqs. 5.9-5.11",
+   "evidenceLocator": "https://doi.org/10.1088/0264-9381/30/4/045008",
+   "date": "2026-12-02"
+  }
+ ],
+ "limitationTriage": [
+  {
+   "limitation": "Only the two-derivative flux action plus the free massless Casimir term; omitted quantum and higher-derivative corrections are not bounded",
+   "closingQuestion": "How large may a correction be before a corrected critical point could become a minimum?",
+   "triedOrSearched": "Section 2 gives a necessary test (L-20)(L-24) deltaV >= 480V at a corrected minimum; Section 5 discusses margins",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "requires a microscopic correction model",
+   "whyNotClosedNow": "outside the stated leading-order scope"
+  },
+  {
+   "limitation": "Effective-theory control: the T8 candidates sit at only a few reduced eleven-dimensional Planck lengths per cycle (about 4.3-5.7 for unit flux, all-antiperiodic cubic torus)",
+   "closingQuestion": "Do the excluded candidates lie in a controlled regime?",
+   "triedOrSearched": "Section 4.1 conditional radius balance from BMearly conventions; numerical theta-integral estimate of the Casimir coefficient; flux increases shrink L as (N^2)^(-1/3)",
+   "estimatedCost": "new research for a full analysis",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "the estimate is conditional (shape and axion equations, electric quantisation and anisotropic limits not imposed); no control is claimed and no universal loss of control is asserted",
+   "whyNotClosedNow": "a full analysis needs the omitted corrections"
+  },
+  {
+   "limitation": "General flat eight-dimensional quotients (nontrivial holonomy), warping and localised sources",
+   "closingQuestion": "Does a restricted shape trace still give an instability on a quotient?",
+   "triedOrSearched": "Section 4 notes that holonomy projects out shape variations and changes the Casimir formula; Section 5 lists surviving configurations",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "different admissible metric spaces and spin weights",
+   "whyNotClosedNow": "requires a new classification"
+  },
+  {
+   "limitation": "Optimality of kappa: it is optimal only for the two displayed bounds",
+   "closingQuestion": "Does the full block-Hessian envelope give a larger constant?",
+   "triedOrSearched": "two-dimensional generalized eigenvalue envelope explored; higher-degree crossing condition; stopped at the planned budget",
+   "estimatedCost": "days",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "no stronger global optimum is claimed",
+   "whyNotClosedNow": "outside the bounded extension budget"
+  },
+  {
+   "limitation": "Sharpness of Theorem 1 at finite coefficients",
+   "closingQuestion": "Is -120/(D+6) attained?",
+   "triedOrSearched": "exact generalized-eigenvector residual; attained for D=9, not for D=7, 8, 10",
+   "estimatedCost": "1 h, exact algebra",
+   "cheap": true,
+   "decision": "CLOSED",
+   "reasonOpen": "",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "Theorem 2 depends on a contraction-sign convention",
+   "closingQuestion": "Does the conclusion survive the opposite sign?",
+   "triedOrSearched": "the opposite sign forces |B|^2 = -|E|^2, hence B=E=0; curvature conclusion unchanged",
+   "estimatedCost": "minutes",
+   "cheap": true,
+   "decision": "CLOSED",
+   "reasonOpen": "",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "The four-form condition and M2 tadpole could read as extra hypotheses in Theorem 3",
+   "closingQuestion": "Are they automatic at a critical point?",
+   "triedOrSearched": "identified as internal C3 axion stationarity; tadpole automatic for r>0 by factorisation",
+   "estimatedCost": "minutes",
+   "cheap": true,
+   "decision": "CLOSED",
+   "reasonOpen": "",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "The four-dimensional de Sitter question",
+   "closingQuestion": "Do these exclusions bear on four-dimensional vacua?",
+   "triedOrSearched": "Section 5 states that it is not decided",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "outside scope",
+   "whyNotClosedNow": "outside scope"
+  }
+ ],
+ "extensionScout": {
+  "by": "the internal Codex review and the lead",
+  "date": "2026-12-02",
+  "proposals": [
+   "stronger uniform T8 bound from a mixed size-shape direction",
+   "full two-dimensional block-Hessian envelope",
+   "explicit numerical bilinear norm for the gap condition",
+   "regime-of-validity estimate (Claude audit)"
+  ],
+  "actions": [
+   "done: Theorem 3 improved from -4 to -kappa",
+   "explored, stopped at budget; no claim",
+   "not pursued; no numerical threshold advertised",
+   "done: Section 4.1 conditional estimate"
+  ]
+ }
+}

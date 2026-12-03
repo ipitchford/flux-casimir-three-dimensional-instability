@@ -1,0 +1,317 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,tabularx,graphicx,microtype,fancyhdr,xcolor}
+\usepackage[margin=24mm,top=23mm,bottom=23mm,headheight=14pt]{geometry}
+\usepackage[colorlinks=true,linkcolor=teal!65!black,urlcolor=teal!65!black,citecolor=teal!65!black]{hyperref}
+\definecolor{ink}{HTML}{244F52}
+\setlength{\emergencystretch}{2em}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{2pt}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{ink}{Flux and Casimir compactifications}}\rhead{\small Anonymous}\cfoot{\small\thepage}
+\hypersetup{pdftitle={Instability of three-dimensional de Sitter candidates supported by flux and Casimir energy},pdfauthor={Anonymous}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\RR}{\mathrm{RR}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\av}[1]{\left\langle #1\right\rangle}
+\newcommand{\ds}{\mathrm{dS}}
+\begin{document}
+\thispagestyle{plain}
+{\noindent\large\color{ink} Quantum gravity\hfill 2 December 2026}\par
+\vspace{8pt}
+{\noindent\LARGE\bfseries Instability of three-dimensional de Sitter candidates supported by flux and Casimir energy\par}
+\vspace{7pt}
+\noindent\textit{Anonymous}\hfill{\small DOI \href{https://doi.org/10.5281/zenodo.24763969}{10.5281/zenodo.24763969}}\par
+\vspace{7pt}
+\noindent\textbf{Abstract.}
+A massless field on a compact space can supply negative Casimir energy. Its competition with positive flux energy can stabilise the overall volume, but stability also requires resistance to changes of shape and coupling. A recent classification left several three-dimensional de Sitter cases open. We exclude metastable vacua in three specified sectors at the order that retains the free-field Casimir potential. For ungauged half-maximal parent theories in dimensions $7\le D\le10$, a mixed radius--dilaton variation gives $m_{\min}^2/H^2\le-120/(D+6)$. For geometric type IIA and IIB direct products, the Ramond--Ramond form equations force zero external curvature on the electric Neveu--Schwarz branch when the internal space is flat and the fluxes are harmonic. A sufficient flux-to-spectral-gap condition also covers spatially varying flux ansatze on unwarped flat products with constant dilaton. For eleven-dimensional supergravity on a flat eight-torus with an ordinary spin structure (periodic or antiperiodic fermion boundary conditions), the electric flux selects a transverse seven-plane. Its shape trace and a mixed metric variation give $m_{\min}^2/H^2\le-\kappa_*$, where $\kappa_*=5098/385-6\sqrt{24950409}/4235\simeq6.16476$. These are finite-modulus statements about the displayed leading potentials, not bounds on omitted quantum corrections. Nontrivial flat eight-dimensional quotients, warping and localised sources lie outside their scope.
+
+\section{Which question can these models answer?}
+A controlled string vacuum with de Sitter spacetime would provide a quantum-gravitational realisation of stationary positive vacuum energy. The internal geometry, coupling and fluxes would have to solve the field equations. Every physical scalar would have to resist small perturbations, and omitted effects would need to be sufficiently bounded to preserve the solution. A finite example could meet that standard without belonging to a parametric family. Conversely, a negative mass squared at a proposed stationary point already rules out a local minimum at the order being tested. Unlike anti-de Sitter space, de Sitter space has no Breitenlohner--Freedman allowance for stable negative scalar mass squared: any such mass produces a growing perturbation. The order-one negative bounds in Hubble units proved here imply growth on a timescale of order $H^{-1}$.
+
+The programme studied here dispenses with localised sources. It threads a smooth compact flat space with flux and includes the vacuum energy of massless fields subject to supersymmetry-breaking boundary conditions. Distinct powers of the internal radius can then balance. Valeixo Bento and Montero ruled out minima with more than three external dimensions in their specified flux--Casimir models. They left several three-dimensional cases open and exhibited a two-modulus feasibility region for an eight-torus \cite[Sects.~2--3]{BM}. In three external dimensions a Neveu--Schwarz three-form can be proportional to the spacetime volume form.
+
+Valeixo Bento and Montero derived the massless Casimir energy on general Riemann-flat manifolds \cite{BMearly}. Aparici, Basile and Risso found numerical shape instabilities in scale-separated anti-de Sitter Casimir vacua \cite{ABR}. Two more recent results delimit the remaining question. Aparici et al.\ developed the full torus shape-Laplacian test for anti-de Sitter stability; their exceptional $(d,n)=(3,8)$ case is addressed using a scale-control argument \cite[Sects.~3--4]{ABBM}. Our eight-torus test instead uses metric variations adapted to the electric flux and proves a de Sitter instability at finite moduli. \'Alvarez-Garc\'ia et al.\ study quasi-de Sitter control, including shape limits, for different internal dimensions and flux content \cite[Sect.~6.2]{ABCV}. We do not claim a new full-shape method, nor a no-go theorem for every flux compactification.
+
+We test those surviving cases. Section~\ref{half} treats the parent theories with sixteen supercharges. Section~\ref{type} tests the form equations in ten-dimensional type II theory. Section~\ref{msec} addresses the proposed eight-torus example. The proofs require different information in each case. A directional second derivative suffices in the first, a Lorentzian form identity in the second, and a trace over metric deformations in the third. Table~\ref{scope} specifies what each proof covers.
+
+\begin{table}[ht]\centering\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.23\linewidth}>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{.27\linewidth}@{}}\toprule
+Parent and internal space & Ingredients tested & Consequence at positive energy \\ \midrule
+Half-maximal, $D=7,8,9,10$ & Surviving radius and dilaton, magnetic two- and three-form flux, electric three-form, one massless Casimir term & A mixed radius--dilaton instability \\
+Type IIA or IIB, flat $X^7$ & Direct product, constant dilaton, source-free form equations, harmonic flux or the gap of Sect.~\ref{gap} & Zero curvature on the electric branch, an instability on the other branch \\
+M-theory, flat $T^8$ & Harmonic magnetic and electric flux, all metric moduli, massless supergravity Casimir energy & A mixed size--shape or transverse shape instability \\ \bottomrule
+\end{tabularx}
+\caption{Scope of the three exclusions. Parent supersymmetry counts the supercharges before the compactification.}\label{scope}
+\end{table}
+
+We use $H$ for the three-dimensional Hubble parameter when it occurs in a mass ratio. In the scalar action our convention is
+\begin{equation}
+ S_3=\frac{1}{2\kappa_3^2}\int\!\sqrt{-g}\,[R-G_{ij}\partial\varphi^i\partial\varphi^j-2V].
+ \label{conv}
+\end{equation}
+Thus $R_3=6V=6H^2$ at a positive critical point in the three-dimensional Einstein metric. The scalar mass operator there is $G^{-1}\nabla^2V$. The Rayleigh quotient, the directional Hessian divided by the kinetic squared length of a trial variation, bounds its smallest eigenvalue from above, including when additional physical scalars mix with the trial direction. Curvatures in Sect.~\ref{type} use the ten-dimensional string-frame product metric. The constant conversion between the two external metrics preserves the sign of the curvature.
+
+\section{Half-maximal parents and the mixed instability}\label{half}
+This section tests the coupling and internal size together, since separate tests can miss an unstable mixed direction.
+Let $n=D-3$, let $R_s$ be the common scale of an internal metric of fixed shape in parent string units, and set $y=\log R_s$. The shifted dilaton is $x=\Phi_D-ny/2$. Integration over the internal volume gives $e^{-2x}$ in front of the three-dimensional string-frame Einstein term. The rescaling $g_{3,s}=e^{4x}g_{3,E}$ removes this factor. Reduction of the metric and dilaton kinetic terms gives $G_{xx}=4$, $G_{yy}=n$, $G_{xy}=0$ on these variations.
+
+Take the ungauged half-maximal action in heterotic string frame. Its three-form and vector kinetic terms share the factor $e^{-2\Phi_D}$ \cite[Eq.~(4.1)]{HSZ}. The nonabelian scalar potential in that general action is absent here. Keep spectator moduli and magnetic fluxes fixed, and assume the radius and dilaton are physical scalars that survive the compactification. The following potential includes the field strengths listed in Table~2 of \cite{BM}, with no gradients of spectator scalars:
+\begin{equation}
+ V_0=a e^{4x-6y}+b e^{4x-4y}+d e^{8x}-c e^{6x-3y}.
+ \label{pot}
+\end{equation}
+Here $a,b,d\ge0$. The first two terms come from the squared norms of internal three- and two-forms. The third comes from an external three-form after eliminating it at fixed conserved charge. In string frame its kinetic term has coefficient $e^{-2x}$, so eliminating the form gives an energy proportional to $e^{2x}$ before the external Weyl rescaling. The massless Casimir energy per unit three-dimensional string-frame volume has degree $-3$ in $R_s$. Its dimensionless coefficient $c$ may depend on shape and boundary conditions. The proof needs only its independence of $x,y$. For $D<10$ these statements concern the massless fields of the $D$-dimensional parent. A tower with masses at the compactification scale would change the Casimir term.
+
+\begin{samepage}\begin{theorem}\label{th:half}
+At every positive critical point of \eqref{pot},
+\[
+  \frac{m_{\min}^2}{H^2}\le -\frac{120}{D+6}.
+\]
+Within the two-field family with freely varying nonnegative flux coefficients, the bound is approached as $A/B\to\infty$, where $A,B$ are the magnetic term magnitudes defined below. For $D=9$ it is already attained at finite $A/B$; for $D=7,8,10$ it is not attained at finite coefficients.
+\end{theorem}\end{samepage}
+\begin{proof}
+Consider $L=3\partial_x-2\partial_y$. The four terms in \eqref{pot} have respective weights $24,20,24,24$ under $L$. Consequently
+\begin{equation}
+ (L-20)(L-24)V_0=0,\qquad L^2V_0\big|_{\rm crit}=-480V_0.
+ \label{op}
+\end{equation}
+The vector $(3,-2)$ has squared length $36+4n$. Dividing \eqref{op} by this length and by $H^2=V_0$ proves the inequality.
+
+For sharpness, write $A,B,E,C$ for the four term magnitudes at the point, with $-C$ the last term. Solving both stationarity equations gives
+\[
+ E=A+B/2,\qquad C=2A+4B/3,\qquad V_0=B/6.
+\]
+The Hessian in $(x,y)$ is
+\begin{equation}
+ \begin{pmatrix}8A&12A+8B\\12A+8B&18A+4B\end{pmatrix},
+ \qquad \det=-32B(5A+2B).
+ \label{hess}
+\end{equation}
+With $B>0$ fixed and $A/B\to\infty$, the leading positive rank-one matrix has kernel generated by $(3,-2)$. In an orthonormal basis with one vector along that kernel the other diagonal entry tends to infinity and the off-diagonal entry stays bounded. The smaller eigenvalue approaches the stated Rayleigh bound. For finite coefficients, equality requires $(3,-2)$ to be a generalised eigenvector. With $G=\operatorname{diag}(4,n)$ and $\lambda=-20B/(n+9)$, the residual is
+\[
+ (\nabla^2V_0-\lambda G)\binom{3}{-2}
+ =\frac{B(6-n)}{n+9}\binom{16}{24}.
+\]
+Since $B>0$, it vanishes only for $n=6$, or $D=9$. There the eigenvalues are $-4B/3$ and $5A+2B$, so the smaller mass ratio is exactly $-8$ for every finite $A\ge0$. In the other stated dimensions the Rayleigh inequality is strict at finite coefficients. This limit and the finite equality describe coefficients in \eqref{pot}, with no assumption that quantised compactifications realise them.
+\end{proof}
+Both diagonal entries in \eqref{hess} are positive for $A,B>0$. Checking the radius and dilaton separately would miss the instability. If $B=0$, stationarity already forces zero energy. The argument allows any number of magnetic vector species and any shape dependence of their kinetic matrix at the chosen spectator values.
+
+\paragraph{How large a correction would be needed?}
+Let $V=V_0+\delta V$ on these two physical directions. At a stationary minimum with $V>0$, applying the same operator gives the necessary condition
+\begin{equation}
+ (L-20)(L-24)\,\delta V\ \ge\ 480 V.
+ \label{correction}
+\end{equation}
+A small value of $\delta V$ alone does not bound the left-hand side. A term of weight $s$ contributes $(s-20)(s-24)\delta V_s$, including its sign. In particular, the conclusion persists for any additional single weight-16 contribution $P=p e^{4x-2y}$, even for signed $p$. At stationarity $6V=B+2P$ and $L^2 V=-480V+32P=-384V-16B$. This covers an ordinary internal gradient or curvature contribution with precisely that homogeneity, provided the two kinetic terms and the Casimir scaling remain as above. Equation~\eqref{correction} leaves models with other correction terms to be tested on their own merits.
+
+\section{The electric three-form in type II theory}\label{type}
+Parameswaran and Serra found an instability for zero external Neveu--Schwarz three-form flux. They explicitly leave the nonzero-flux branch open in three dimensions \cite[Eqs.~(3.21)--(3.24)]{PS}. To decide that case one must impose the Ramond--Ramond (RR) form equations as well as the Einstein and dilaton equations.
+
+Take an unwarped string-frame direct product $M_3\times X^7$, where $M_3$ is maximally symmetric and $X$ is compact, oriented and without boundary. Take a constant dilaton $g_s=e^\Phi$. Retain the two-derivative type II bulk action and the free massless Casimir contribution at zero external derivative order. Assume that this contribution has no dilaton or form-field source and zero integrated ten-dimensional stress trace. Uniform rescaling of all lengths in a scale-free massless vacuum functional gives precisely the last property at this order. A local stress with curvature-dependent or anomalous trace requires a separate term. We use only the integrated condition.
+
+For a $p$-form we use $|G|^2=G_{M_1\ldots M_p}G^{M_1\ldots M_p}/p!$, with one timelike dimension. Let $v$ denote the external volume form with $|v|^2=-1$. External symmetry permits $H_3=hv+K$, where $K$ is an internal three-form and $h$ is constant by the Bianchi identity. Initially take closed and co-closed RR field strengths, as for harmonic internal magnetic and electric representatives in the product metric. Their derivatives vanish in the Bianchi identities and form equations; their wedge couplings still have to vanish. We return to spatially varying strengths below.
+
+\begin{theorem}\label{th:type}
+Under these hypotheses, if $h\ne0$, then $R_3=-\av{R_7}_X$, where brackets denote the internal volume average. In particular a flat internal metric forces $R_3=0$. If $h=0$ and the ordinary universal dilaton survives, every positive stationary point of the leading potential has a negative scalar mass squared.
+\end{theorem}
+\begin{proof}
+In IIA, the Bianchi identities for $F_2$ and $F_4$ imply $hF_0=hF_2=0$ since $F_2$ is internal. In IIB, the Bianchi identity for $F_3$ implies $hF_1=0$. Put $G=F_4$ in IIA and $G=F_3$ in IIB. The surviving equations needed in each theory are
+\begin{equation}
+ H_3\wedge G=0,\qquad H_3\wedge\star_{10}G=0 .
+ \label{wedges}
+\end{equation}
+In IIA they follow from the $F_4$ and $F_2$ equations of motion. In IIB they follow from the $F_5$ Bianchi identity and the $F_1$ equation of motion \cite[App.~B, Eqs.~(B.7)--(B.8)]{PS}. The self-dual IIB five-form contributes zero to the ten-dimensional stress trace.
+
+Write $G=B+v\wedge E$, with internal $B,E$. The external component of the first wedge equation and the internal component of the equivalent contraction $\iota_{H_3}G=0$ give
+\[
+ hB=K\wedge E,\qquad hE=\iota_K B.
+\]
+Here $\iota_K$ is the adjoint of $K\wedge$ on internal forms. The minus sign in the timelike norm of $v$ fixes the sign of the second equality. Pair these equations with $B$ and $E$. Their right-hand sides are equal, so $|B|^2=|E|^2$. Thus the Lorentzian norm $|G|_{10}^2$ vanishes even when $G$ is nonzero. The curvature conclusion also follows if the contraction is written with the opposite relative sign: pairing would give $|B|^2=-|E|^2$, forcing $B=E=0$, so the same trace contribution vanishes.
+
+For clarity, the constant-dilaton trace combination in the string-frame metric is
+\begin{equation}
+ R_3+\av{R_7}_X=\frac{g_s^2}{4}\sum_q(5-q)\av{|F_q^{\rm int}|^2}_X.
+ \label{trace}
+\end{equation}
+Here electric RR components are written as their internal magnetic duals; each physical contribution is counted once. This is the integrated form of \cite[Eq.~(2.24)]{PS}. It follows by eliminating $|H_3|^2$ between the dilaton equation and the Einstein trace. The two components of $G$ have complementary ranks $q$ and $10-q$ and equal internal squared norm. Their weights in \eqref{trace} cancel. All other contributing RR ranks have vanished or have weight zero. This proves the first assertion.
+
+When $h=0$, hold the internal string metric, spectator fields and charges fixed and vary the shifted three-dimensional dilaton $x$. The potential has the form $V=a e^{4x}+b e^{6x}$; the NS magnetic and internal-curvature terms have weight four, while RR terms and the leading Casimir term have weight six. The charge combination that would produce an electric NS contribution vanishes on this branch. At stationarity $\partial_x^2 V=-24V$. In the convention \eqref{conv}, $G_{xx}=4$, so $m_{\min}^2/H^2\le-6$ whenever $V>0$. This last argument recovers the known branch of \cite{PS}.
+\end{proof}
+
+For the particular Scherk--Schwarz product $Y^m\times T^{7-m}$ studied in \cite[Sect.~2.3.2]{PS}, those authors also derive that positive external curvature requires positive $R_Y$ for $m>0$, with the Casimir stress specified there. Their condition and Theorem~\ref{th:type} exclude positive curvature on the harmonic electric branch for either sign of $R_Y$ in that product ansatz. On a general negatively curved internal manifold the trace identity by itself allows $R_3>0$.
+
+The algebra has two checks. On an equal-radius $\mathrm{AdS}_3\times S^3\times T^4$ geometry the opposite scalar curvatures cancel, as in the known mixed-flux solutions \cite[Sect.~5.4, Eqs.~(5.9)--(5.11)]{FH}. Locally, with unit internal $K=e^{123}$, $h=1$ and $E=e^4$, the IIA choice $B=e^{1234}$ satisfies both equations in \eqref{wedges}, and $G$ has zero norm. In IIB one can take $E=1$ and $B=K$. Dropping either equation would lose the proof. More generally, the residuals $u=hB-K\wedge E$ and $s=hE-\iota_KB$ give
+\[
+ h(|B|^2-|E|^2)=\av{u,B}-\av{s,E}.
+\]
+A corrected form equation can therefore be tested directly for its effect on the cancellation.
+
+\subsection{When fluxes are allowed to vary}\label{gap}
+A flat compact manifold has a finite torus cover. Its harmonic forms are parallel, by the Bochner identity. This fact alone does not force interacting field strengths to be harmonic. The following sufficient condition derives spatial constancy from the smooth source-free equations.
+
+Use positive internal norms and collect the internal magnetic and electric components of $H_3$ and $g_s F_p$ into $U$. Include the scalar $h$ and use a set of independent components for the self-dual five-form. On a flat direct product at constant $g_s$, the source-free Bianchi and Maxwell equations \cite[Eqs.~(B.7)--(B.9)]{PS} have the form
+\begin{equation}
+ \mathcal DU=\mathcal B(U,U),\qquad \mathcal D=(\dd_X,\dd_X^\dagger)
+ \label{fluxsys}
+\end{equation}
+componentwise. Indeed, splitting a ten-dimensional Bianchi equation produces the exterior derivatives of the magnetic and electric parts. The equation for the Hodge dual gives their codifferentials. Self-duality supplies the missing half for $F_5$. The right sides are wedges and Hodge contractions of two components, with constant coefficients. Dressing the RR fields by $g_s$ removes the factor $g_s^2$ in the NS equation. Thus the symmetric polarisation $\mathcal B$ is a parallel bilinear map. Let $C_{\mathcal B}$ be its fibrewise operator norm in the chosen direct-sum metrics. Let $\lambda_1$ be the least positive Hodge-Laplacian eigenvalue over the component bundles, measured in the same internal metric.
+
+One may take the independent internal component degrees to be $(3,0,0,2,4,1)$ in IIA, for $(K,h,g_sF_0,g_sF_2,g_sB_4,g_sE_1)$, and $(3,0,1,3,0,5)$ in IIB, for $(K,h,g_sF_1,g_sB_3,g_sE_0,g_sF_5^{\rm int})$. In IIB the external five-form component is supplied by self-duality. These finite direct sums fix the meaning of the operator norm; no numerical value of $C_{\mathcal B}$ is assumed.
+
+Let $P$ and $P'$ project onto parallel sections of the input and output bundles. On the torus cover $PU$ is the average of the lifted field, so $\|PU\|_\infty\le\|U\|_\infty$. Compactness and integration by parts give $P'\mathcal DU=0$. The field $\mathcal B(PU,PU)$ is parallel. Therefore
+\[
+ \mathcal DU=(1-P')\bigl[\mathcal B(U,U)-\mathcal B(PU,PU)\bigr].
+\]
+The orthogonal projection is contractive. The spectral theorem and the bilinear estimate yield
+\begin{align}
+ \sqrt{\lambda_1}\|U-PU\|_2 &\le \|\mathcal DU\|_2\nonumber\\
+ &\le\|\mathcal B(U,U)-\mathcal B(PU,PU)\|_2
+ \le 2C_{\mathcal B}\|U\|_\infty \|U-PU\|_2.
+ \label{gapineq}
+\end{align}
+Hence $2C_{\mathcal B}\|U\|_\infty<\sqrt{\lambda_1}$ forces \emph{all} fluxes to be parallel. Theorem~\ref{th:type} applies to every smooth solution obeying this sufficient flux hierarchy, including solutions initially allowed to vary on $X$. Both sides of the strict inequality have units of inverse length. The hierarchy compares flux with the internal excitation scale. Weak string coupling or a large radius alone does not imply it. Warping, a varying dilaton or a quantum form current would change \eqref{fluxsys}.
+
+\section{The eight-torus in M-theory}\label{msec}
+The eight-torus poses a different problem. A volume potential with two independent flux energies has enough powers of the radius to allow a positive local minimum. Valeixo Bento and Montero studied the volume and a single shape variable, and found that their necessary inequalities permitted part of the flux parameter space \cite[Fig.~2]{BM}. To test the full space, we use the direction singled out by the electric flux. All torus metrics, including metrics far from the unit cube, enter the proof. A spin structure specifies the periodic or antiperiodic boundary condition of fermions around each torus cycle. The potential includes the internal three-form axions, scalar fields obtained from its periods; their stationarity gives the four-form condition used below.
+
+\begin{theorem}\label{th:torus}
+In the source-free harmonic-flux reduction of eleven-dimensional supergravity on a flat $T^8$, include the one-loop Casimir term of the massless supergravity multiplet with an ordinary torus spin structure. Every positive critical point of this potential that obeys the four-form field equation satisfies
+\[
+ \frac{m_{\min}^2}{H^2}\le-\kappa_*<-6,\qquad
+ \kappa_*=\frac{5098}{385}-\frac{6\sqrt{24950409}}{4235}
+ \simeq6.16476.
+\]
+This constant is the optimum of the two explicit upper bounds used below; it is not asserted to be the optimal bound over physical compactifications.
+\end{theorem}
+\begin{proof}
+Denote the magnetic four-form contribution by $A$, the electric contribution at fixed dual flux by $E$, and the magnitude of the negative Casimir energy by $C$. If the spin structure is periodic on every cycle then $C=0$, and the volume derivative cannot vanish at positive energy. Otherwise the standard Poisson-resummed lattice formula gives
+\begin{equation}
+ C=\mathcal N\,(\vol T^8)^{-2}
+   \sum_{0\ne w\in\Lambda} [1-\sigma(w)]\,[g(w,w)]^{-11/2},\qquad \mathcal N>0 .
+ \label{lattice}
+\end{equation}
+Here $\sigma:\Lambda\to\{+1,-1\}$ is the fermion spin character. Equal boson and fermion multiplicities in eleven dimensions give the factor $1-\sigma(w)$. The heat-kernel integral over the massless field, with the zero-winding term removed, gives the power $-11/2$. The internal volume factor from Poisson resummation and the external Einstein-frame factor $(\vol T^8)^{-3}$ leave $(\vol T^8)^{-2}$ \cite[Sect.~3.1]{ABBM}. All weights have the same sign. The sum and its first two metric derivatives converge locally uniformly, since the power $11$ exceeds the lattice dimension $8$.
+
+Under $g\mapsto R^2g$, the contributions $A,E,C$ scale with powers $-24,-30,-27$, respectively. Each flux term contains $(\vol T^8)^{-2}$ times the squared norm of an internal four- or seven-form. At a stationary radius, $27C=24A+30E$. If $V=A+E-C>0$ then $A>0$, and, on writing $r=E/A$, we have
+\begin{equation}
+ 0\le r<1,\qquad c_r=C/A=(8+10r)/9,\qquad V/A=(1-r)/9.
+ \label{rads}
+\end{equation}
+The radial kinetic coefficient is $8(8+1)=72$ in \eqref{conv}. The uniform radius alone bounds the smallest mass ratio by
+\begin{equation}
+ f(r)=\frac{9(90r-72)}{72(1-r)} .
+ \label{fr}
+\end{equation}
+This also treats $r=0$, where there is no electric direction.
+
+For $r>0$, write the eleven-dimensional four-form as $G_4=B+v\wedge\ell$ with a nonzero one-form $\ell$ on $T^8$. In a product solution with harmonic flux, $\dd\star G_4+\tfrac12G_4\wedge G_4=0$ implies $\ell\wedge B=0$. In the reduced potential this is precisely the internal $C_3$ axion stationarity condition, rather than an additional restriction on a full critical point. The internal field equation also requires the source-free M2 tadpole $B\wedge B=0$, the condition of zero induced membrane charge. Hence $B=\hat\ell\wedge b_3$ for some three-form $b_3$ on the seven-plane $W=\ker\ell$, where $\hat\ell$ has unit norm at the candidate. This factorisation automatically gives $B\wedge B=0$ for $r>0$; at $r=0$ the tadpole remains required for a physical background but is not needed for the radial bound. The background internal seven-form dual to the electric field lies wholly on $W$. All following metric variations hold the magnetic and dual flux coefficients fixed, with internal axions fixed on the same Page-charge branch, meaning a fixed conserved flux charge including the Chern--Simons potential contribution. Locally the closed Page representative is $Q_7=F_7+\tfrac12 C_3^{\rm int}\wedge B$, where $F_7=(\star_{11}G_4)_{\rm int}$ and $C_3^{\rm int}$ is the internal three-form potential. On a fixed charge branch, fixing the axions and $B$ fixes the coefficients of $F_7=Q_7-\tfrac12 C_3^{\rm int}\wedge B$. For the block metric variations below, this seven-form remains supported on $W$ and its dual remains normal to $W$; thus $\ell\wedge B=0$ is preserved. We vary the metric off shell after eliminating the external form at that fixed charge, rather than holding its electric field amplitude fixed. A constant deformation of the flat metric descends to the same torus even when $W$ is irrational relative to its lattice. Such deformations are physical torus moduli: a periodic infinitesimal diffeomorphism has zero average metric derivative and cannot generate a nonzero constant symmetric tensor. Large lattice diffeomorphisms make discrete identifications and do not remove these tangent directions.
+
+Normalise the summands of \eqref{lattice} by their sum to obtain probability weights. For each winding vector put $t=|w_W|^2/|w|^2$. Stretching just the line normal to $W$ gives logarithmic derivatives $-4$ for $A$, $-2$ for $E$, and $-[2+11(1-t)]$ for each Casimir summand. Since the potential is stationary, the mean $\mu=\mathbb E[t]$ satisfies
+\begin{equation}
+ 4A+2E=C(13-11\mu),\qquad
+ \mu=\frac{2(28r+17)}{11(5r+4)} .
+ \label{mom}
+\end{equation}
+
+Next vary the metric on $W$ along $g_W(u)=\exp(2u S)$ in orthonormal coordinates, where $S$ runs through a trace-orthonormal basis of traceless symmetric $7\times7$ matrices. These 27 variations keep the volume fixed and have unit kinetic norm since $\dd s^2=\frac14\tr(g^{-1}\dd g)^2$ in the shape directions. The electric contribution is constant. The squared three-form norm is $|\exp(-u\rho_3(S))b_3|^2$, with $\rho_3$ the action on an exterior cube. Its summed second derivative is $(216/7)A$. For a coordinate three-form, the trace-free diagonal generators contribute $3-9/7$, and off-diagonal generators contribute $3(7-3)/2$ to $\sum_S|\rho_3(S)b_3|^2$. Multiply their sum by four. Coordinate sign changes eliminate cross terms, and permutations give the same diagonal coefficient everywhere.
+
+For the Casimir term, $\sum_S S^2=(27/7)I$ and $\sum_S(u^TSu)^2=(6/7)|u|^4$ on $W$. Two derivatives of a winding summand give its value times $(22/7)(39t^2-27t)$ after summation over $S$. Writing $T_W$ for the trace of the Hessian of the \emph{total} potential over these directions, the positivity of the winding weights gives $\mathbb E[t^2]\ge\mu^2$ and hence
+\begin{align}
+ \frac{T_W}{A}
+ &\le \frac{216}{7}-\frac{22c_r}{7}(39\mu^2-27\mu)\nonumber\\
+ &=-\frac{16(3262r^2+397r-1391)}{231(5r+4)} .
+ \label{shape}
+\end{align}
+At least one direction has Rayleigh quotient no greater than the mean. Dividing \eqref{shape} by $27V/A$ gives the second bound
+\begin{equation}
+ g(r)=-\frac{16(3262r^2+397r-1391)}{693(5r+4)(1-r)} .
+ \label{gr}
+\end{equation}
+The transverse bound decreases on $0\le r<1$, since
+\[g\,'(r)=-\frac{16(583r^2+1354r+331)}{77(1-r)^2(5r+4)^2}.\]
+
+To obtain the other bound, combine size and shape in one variation. Scale the metric on the normal line by $e^{4u}$ and on $W$ by $e^{2u}$, holding the same fluxes fixed. Its kinetic norm is
+\[
+ 2^2+7+(2+7)^2=92.
+\]
+Indeed the general logarithmic metric variation $S$ in three external dimensions has kinetic norm $\tr S^2+(\tr S)^2$. The magnetic and electric energies have respective weights $-28$ and $-32$. A winding term, divided by its value at $u=0$, becomes
+\[
+ e^{-18u}\bigl[(1-t)e^{4u}+te^{2u}\bigr]^{-11/2}.
+\]
+Its second derivative at zero is $1600-902t+143t^2$. The same moment inequality used above therefore gives the Rayleigh bound
+\begin{equation}
+ j(r)=\frac{784+1024r-c_r(1600-902\mu+143\mu^2)}{92(1-r)/9}
+ =\frac{2(6308r^2-331r-4681)}{253(1-r)(5r+4)}.
+ \label{jr}
+\end{equation}
+The discarded variance contributes $-143C\operatorname{Var}(t)$ to the directional Hessian, so the inequality is in the required direction. Moreover,
+\[
+ j'(r)=\frac{18(517r^2+406r+373)}{253(1-r)^2(5r+4)^2}>0,
+ \quad j(r)-g(r)=\frac{2(90692r^2+4745r-50077)}{1449(1-r)(5r+4)}.
+\]
+The numerator of the difference is strictly increasing for $r\ge0$ and has exactly one root in $(0,1)$:
+\[
+ r_* =\frac{27\sqrt{24950409}-4745}{181384}\simeq0.717379.
+\]
+Consequently $\min\{j(r),g(r)\}$ is at most its value at the crossing, namely $-\kappa_*$. This proves the bound for $r>0$. At $r=0$, the radial bound \eqref{fr} is $-9<-\kappa_*$ and needs no electric direction.
+\end{proof}
+
+\begin{figure}[ht]\centering
+\includegraphics[width=.86\linewidth]{mass_bounds.pdf}
+\caption{Upper bounds on the lightest mass at a positive stationary point on $T^8$. The mixed metric bound $j$ increases and the transverse shape bound $g$ decreases; their lower envelope never exceeds $-\kappa_*$. The vertical line marks their crossing. The radial test $f$ is included for comparison.}\label{fig:bounds}
+\end{figure}
+
+The importance of restricting the trace to $W$ can be checked directly. The full-torus shape eigenvalues of \cite[Eqs.~(3.9), (3.15)]{ABBM} give a full shape trace of $A(43/3-175r/12)$, which is positive at $r=4/5$. The radial curvature vanishes there. The two tests can therefore both miss the instability. The transverse trace at the same point is at most $-50714A/5775$. The proof uses all admissible shape variations on a plain torus. A nontrivial holonomy group can project some of them out on a quotient, and its Casimir term need not have the torus winding formula.
+
+\subsection{Where does flux quantisation place the candidate scales?}
+The instability theorem does not establish effective-theory control. A conditional estimate is possible for a cubic torus with cycle length $L$ (not radius $L/2\pi$). Use the source convention $\kappa_{11}^2=\ell_{11}^9$, so $\ell_{11}$ is the reduced eleven-dimensional Planck length. For integer magnetic fluxes $N_I$, put $N^2=\sum_I N_I^2\ge1$. The magnetic and Casimir energy densities in the eleven-dimensional product metric are
+\[
+ \rho_A=\frac{\alpha N^2}{\ell_{11}^3L^8},\qquad
+ \rho_C=-\frac{c_\sigma}{L^{11}},\qquad
+ \alpha=(\pi/2)^{2/3},
+\]
+using \cite[Eq.~(A.6) and Sect.~4.3]{BMearly}. The 128 bosonic and 128 fermionic polarisations give
+\[
+ c_\sigma=\frac{64\Gamma(11/2)}{\pi^{11/2}}
+ \sum_{0\ne m\in\mathbb Z^8}\frac{1-\sigma(m)}{|m|^{11}}.
+\]
+The common Weyl factor cancels from $C/A$, so radius stationarity in \eqref{rads} requires
+\[
+ \left(\frac{L}{\ell_{11}}\right)^3
+ =\frac{9c_\sigma}{(8+10r)\alpha N^2}.
+\]
+For example, antiperiodic fermions on all eight cycles give $c_\sigma\simeq218.813$ by numerical theta-integral quadrature. For $N^2=1$ and $0\le r<1$, the necessary balance places $L/\ell_{11}$ between approximately $4.3$ and $5.7$. Increasing magnetic flux decreases this length as $(N^2)^{-1/3}$; it does not produce a large-volume limit at fixed cubic shape and spin structure.
+
+These are only a few reduced Planck lengths per cycle, but this does not by itself prove that every correction is large. The internal metric is flat. The external Hubble parameter $H_{\rm prod}$ in the eleven-dimensional product metric obeys
+\[
+ (H_{\rm prod}\ell_{11})^2
+ =\frac{\alpha N^2(1-r)}{9(L/\ell_{11})^8},
+\]
+which gives $H_{\rm prod}\ell_{11}\simeq3.8\times10^{-4}$ at the illustrative $N^2=1,r=0$ radius balance. Small external curvature thus need not imply large internal cycles. This estimate imposes neither all shape and axion equations nor electric-charge quantisation and is not a constructed critical point. It does not cover anisotropic limits or bound corrections. Eleven-dimensional supergravity has no tunable dilaton; no weakly coupled string description is established here. Nor do the freely varying coefficients of Theorem~\ref{th:half} establish large volume or weak coupling for its extrema. The exclusions concern the stated leading potentials, without a claim of controlled vacua in any of the three sectors.
+
+\section{Consequences for the vacuum question}
+Within the free-field Casimir approximation, the half-maximal sectors of Table~2 of \cite{BM} that have the action \eqref{pot} admit no de Sitter minimum. This statement holds even if the remaining shape and vector-multiplet moduli can be fixed. For ten-dimensional type II parents on a flat seven-manifold, the geometric, untwisted, constant-dilaton product with harmonic flux also fails. Here the ten-dimensional form equations discard configurations that a search over independent positive flux energies could retain. For the eight-torus in eleven dimensions, an allowed point in the two-modulus search of \cite{BM} cannot be a metastable solution once one imposes the four-form equation and includes the transverse metric moduli.
+
+These exclusions have different margins. The half-maximal and torus results give masses in units of the de Sitter curvature scale. If a correction is small compared with the individual potential terms, it can still be large compared with $V$ or the lightest mass. Equation~\eqref{correction} states a necessary test at a corrected critical point. The type II electric result instead gives exactly zero curvature at leading order on flat space. Determining the sign when a leading Minkowski branch is lifted requires the omitted terms. None of the arguments bounds those terms in a four-dimensional warped compactification.
+
+Other surviving configurations include non-toroidal eight-dimensional flat manifolds in M-theory, and lower-dimensional maximal parent theories with extra form fields, duality bundles or scalar fluxes. An integrated trace on a quotient cannot simply reuse the 27-dimensional torus variation. Parametric-control results, including the shape-limit analysis of \cite{ABCV}, answer a different question from the finite-modulus Hessian test proved here. The physically relevant four-dimensional existence question is not decided by these results.
+
+\paragraph{Verification.}
+The accompanying Python scripts reproduce the mixed Hessian, the Lorentzian sign in 175 basis examples, the exterior-cube coefficient in 630 basis and polarisation checks, and the transverse and mixed metric identities. Rational enclosures give $6.16476254<\kappa_*<6.16476255$. The analytic proofs supply the generality beyond these checks; the scripts do not solve the compactification equations or bound omitted corrections. Figure~\ref{fig:bounds} is generated from \eqref{fr}, \eqref{gr} and \eqref{jr}.
+
+\paragraph{Availability and licence.}
+The accompanying source and verification scripts specify their dependencies and replay commands. Text and original data are dedicated to the public domain under CC0-1.0; code is licensed under MIT.
+
+\begin{thebibliography}{10}\small
+\bibitem{BM} Valeixo Bento, B., \& Montero, M. (2026). de Sitter no-go's for Riemann-flat manifolds and a link to semidefinite optimisation. \textit{Journal of High Energy Physics, 2026}(4), 97. \url{https://doi.org/10.1007/JHEP04(2026)097}. arXiv:2510.18945v1.
+\bibitem{BMearly} Valeixo Bento, B., \& Montero, M. (2026). An M-theory dS maximum from Casimir energies on Riemann-flat manifolds. \textit{Journal of High Energy Physics, 2026}(1), 99. \url{https://doi.org/10.1007/JHEP01(2026)099}. Corrected version: arXiv:2507.02037v3. Erratum: \textit{Journal of High Energy Physics, 2026}(7), 191. \url{https://doi.org/10.1007/JHEP07(2026)191}
+\bibitem{ABR} Aparici, M., Basile, I., \& Risso, N. (2026). Instabilities in scale-separated Casimir vacua. \textit{Journal of High Energy Physics, 2026}(4), 18. \url{https://doi.org/10.1007/JHEP04(2026)018}. arXiv:2507.17802v2.
+\bibitem{ABBM} Aparici, M., Basile, I., Valeixo Bento, B., \& Montero, M. (2026). \textit{Scale-separated AdS vacua on Riemann-flat manifolds} [Preprint]. arXiv. \url{https://arxiv.org/abs/2610.27058v1}
+\bibitem{ABCV} \'Alvarez-Garc\'ia, R., Basile, I., Chen, S., \& Vafa, C. (2026). \textit{Scale-separated quasi-dS and the Swampland} [Preprint]. arXiv. \url{https://arxiv.org/abs/2611.10116v1}
+\bibitem{HSZ} Hohm, O., Sen, A., \& Zwiebach, B. (2015). Heterotic effective action and duality symmetries revisited. \textit{Journal of High Energy Physics, 2015}(2), 79. \url{https://doi.org/10.1007/JHEP02(2015)079}. arXiv:1411.5696v2.
+\bibitem{PS} Parameswaran, S., \& Serra, M. (2024). On (A)dS solutions from Scherk--Schwarz orbifolds. \textit{Journal of High Energy Physics, 2024}(10), 39. \url{https://doi.org/10.1007/JHEP10(2024)039}. arXiv:2407.16781v1.
+\bibitem{FH} Figueroa-O'Farrill, J., \& Hustler, N. (2013). Symmetric backgrounds of type IIB supergravity. \textit{Classical and Quantum Gravity, 30}, 045008. \url{https://doi.org/10.1088/0264-9381/30/4/045008}. arXiv:1209.4884v1.
+\end{thebibliography}
+\end{document}

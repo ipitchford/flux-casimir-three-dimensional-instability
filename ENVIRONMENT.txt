@@ -1,0 +1,23 @@
+Release replay environment (2 December 2026, macOS arm64 host)
+Interpreter (printed inside the run, not assumed): uv-managed CPython 3.12.11, invoked from the package root as
+  uv run -q --no-project --python 3.12 --with sympy==1.14.0 python3 -I -B -O <script>.py
+with SymPy 1.14.0 (also printed inside the run; pinned in requirements.txt). sys.flags.optimize = 1 was printed.
+Working directory: the package root. Flags: -I -B -O for every checker; every check raises an explicit exception and
+exits 1 on failure (no assert). OMP/OPENBLAS/MKL threads set to 1. No random numbers are used; one process at a time.
+Run times: each checker a few seconds.
+GitHub CI: ubuntu-latest, actions/setup-python 3.12, pip install -r requirements.txt (SymPy 1.14.0). Every push:
+MANIFEST.sha256 check; the three checkers under -O in a fresh copy; byte comparison of each output with results/;
+three negative controls.
+Comparison policy (CI, README, this file and REPLAY_RECEIPT.md): every regenerated checker output must be
+byte-identical to its file in results/. All printed lines are exact statements (integers, rationals, polynomials and
+rational decimal enclosures computed with integer arithmetic); no tolerance is declared and none is applied. No
+checker output prints interpreter, environment, path or timing fields. results/interpreter.txt records the lead's
+original interpreter and is excluded from comparison. The macOS release replay matched every output byte for byte.
+Negative controls (exact changes; each altered copy must exit 1 under -O with the named RuntimeError):
+  verify_main.py       first exponential weight changed from 24 to 25
+  verify_transverse.py exterior-cube coefficient changed from 216/7 to 217/7
+  verify_extension.py  constant of the mixed winding second derivative changed from 1600 to 1601
+The exact sed edits are in .github/workflows/replay.yml.
+Figure: plot_mass.py with requirements-plot.txt (matplotlib 3.10.0, numpy 2.x) draws mass_bounds.pdf; illustration
+only, not part of the checks.
+PDF: pdfTeX (TeX Live), three passes with -halt-on-error, no warnings; 10 A4 pages; author metadata Anonymous.
